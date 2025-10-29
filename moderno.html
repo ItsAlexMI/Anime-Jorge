@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Moderno</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-in': 'bounceIn 0.8s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        bounceIn: {
+                            '0%': { transform: 'scale(0.3)', opacity: '0' },
+                            '50%': { transform: 'scale(1.05)' },
+                            '70%': { transform: 'scale(0.9)' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-indigo-100 via-purple-50 to-pink-100 text-gray-900 font-sans min-h-screen">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-700 via-cyan-600 to-teal-500 text-white py-8 shadow-2xl">
+        <div class="container mx-auto px-4 text-center animate-fade-in">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Anime Moderno</h1>
+            <p class="text-lg md:text-xl">De los 90s al presente: diversidad y globalización</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-xl py-4">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-purple-600 hover:text-purple-800 font-semibold">← Volver al Inicio</a>
+                <ul class="flex space-x-6">
+                    <li><a href="origenes.html" class="text-purple-600 hover:text-purple-800">Orígenes</a></li>
+                    <li><a href="edad-oro.html" class="text-purple-600 hover:text-purple-800">Edad de Oro</a></li>
+                    <li><a href="moderno.html" class="text-blue-700 font-semibold">Anime Moderno</a></li>
+                    <li><a href="futuro.html" class="text-purple-600 hover:text-purple-800">Futuro</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12 space-y-16">
+        <!-- Intro -->
+        <section class="bg-white rounded-2xl shadow-2xl p-10 animate-slide-up">
+            <h2 class="text-3xl font-bold text-blue-600 mb-6">La Era Contemporánea (1990s-Presente)</h2>
+            <p class="text-gray-700 leading-relaxed mb-6">
+                El anime moderno ha visto una explosión de diversidad, con producciones de alta calidad que abarcan todos los géneros imaginables. Desde series para niños hasta dramas psicológicos profundos, el anime se ha convertido en un fenómeno global, influenciando películas, videojuegos y la cultura pop mundial.
+            </p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Anime_eye.svg/800px-Anime_eye.svg.png" alt="Anime Moderno" class="w-full rounded-lg shadow-lg animate-bounce-in">
+        </section>
+
+        <!-- Timeline -->
+        <section class="bg-white rounded-2xl shadow-2xl p-10 animate-slide-up">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">Línea del Tiempo Moderna</h2>
+            <div class="relative">
+                <div class="absolute left-1/2 transform -translate-x-1/2 w-1 bg-gradient-to-b from-blue-500 to-cyan-500 h-full"></div>
+                <div class="space-y-12">
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-xl font-semibold text-blue-600">1995</h3>
+                            <p class="text-gray-600">Ghost in the Shell explora la realidad virtual y la identidad humana.</p>
+                        </div>
+                        <div class="w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="w-1/2 pl-8">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Ghost_in_the_Shell_movie_poster.jpg" alt="Ghost in the Shell" class="rounded-md shadow-md">
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/5/5d/Akira_%28movie_poster%29.jpg" alt="Evangelion" class="rounded-md shadow-md">
+                        </div>
+                        <div class="w-4 h-4 bg-cyan-500 rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-xl font-semibold text-cyan-600">1995</h3>
+                            <p class="text-gray-600">Neon Genesis Evangelion redefine el mecha genre con psicología profunda.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-xl font-semibold text-teal-600">1997</h3>
+                            <p class="text-gray-600">Pokémon conquista el mundo, llevando el anime a audiencias masivas.</p>
+                        </div>
+                        <div class="w-4 h-4 bg-teal-500 rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="w-1/2 pl-8">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/2/29/Astro_Boy.jpg" alt="Pokémon" class="rounded-md shadow-md">
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/5/5d/Akira_%28movie_poster%29.jpg" alt="Your Name" class="rounded-md shadow-md">
+                        </div>
+                        <div class="w-4 h-4 bg-teal-600 rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-xl font-semibold text-teal-700">2016</h3>
+                            <p class="text-gray-600">Your Name se convierte en un fenómeno global, rompiendo récords de taquilla.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modern Genres -->
+        <section class="bg-white rounded-2xl shadow-2xl p-10 animate-slide-up">
+            <h2 class="text-3xl font-bold text-blue-600 mb-8">Géneros y Tendencias Modernas</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-gradient-to-br from-blue-100 to-cyan-100 p-4 rounded-xl text-center">
+                    <h3 class="text-lg font-semibold text-blue-800 mb-2">Shonen</h3>
+                    <p class="text-sm text-gray-700">Acción y aventura para jóvenes, como Naruto y One Piece.</p>
+                </div>
+                <div class="bg-gradient-to-br from-cyan-100 to-teal-100 p-4 rounded-xl text-center">
+                    <h3 class="text-lg font-semibold text-cyan-800 mb-2">Seinen</h3>
+                    <p class="text-sm text-gray-700">Temáticas maduras, como Death Note y Steins;Gate.</p>
+                </div>
+                <div class="bg-gradient-to-br from-teal-100 to-green-100 p-4 rounded-xl text-center">
+                    <h3 class="text-lg font-semibold text-teal-800 mb-2">Shojo</h3>
+                    <p class="text-sm text-gray-700">Romance y drama, como Fruits Basket y Sailor Moon.</p>
+                </div>
+                <div class="bg-gradient-to-br from-green-100 to-blue-100 p-4 rounded-xl text-center">
+                    <h3 class="text-lg font-semibold text-green-800 mb-2">Isekai</h3>
+                    <p class="text-sm text-gray-700">Transportados a otros mundos, como Sword Art Online.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global Impact -->
+        <section class="bg-gradient-to-r from-blue-600 to-cyan-600 text-white rounded-2xl p-10 animate-slide-up">
+            <h2 class="text-3xl font-bold text-center mb-6">Impacto Global y Tecnología</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Streaming y Accesibilidad</h3>
+                    <ul class="space-y-2">
+                        <li>• Plataformas como Crunchyroll, Netflix y Funimation</li>
+                        <li>• Subtítulos y doblajes en múltiples idiomas</li>
+                        <li>• Acceso instantáneo a catálogos masivos</li>
+                        <li>• Comunidad global de fans conectados</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Innovaciones Técnicas</h3>
+                    <ul class="space-y-2">
+                        <li>• CGI híbrido para efectos espectaculares</li>
+                        <li>• Animación digital de alta resolución</li>
+                        <li>• Colaboraciones con Hollywood</li>
+                        <li>• Realidad virtual y experiencias inmersivas</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 text-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Anime_eye.svg/800px-Anime_eye.svg.png" alt="Anime Global" class="mx-auto rounded-lg shadow-lg">
+            </div>
+            <blockquote class="text-xl italic border-l-4 border-white pl-4 mt-6">
+                "El anime moderno no conoce fronteras; es un lenguaje universal de historias."
+            </blockquote>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-800 to-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Historia del Anime. Mira hacia el futuro del medio.</p>
+        </div>
+    </footer>
+</body>
+</html>

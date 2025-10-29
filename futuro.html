@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Futuro del Anime</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-in': 'bounceIn 0.8s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        bounceIn: {
+                            '0%': { transform: 'scale(0.3)', opacity: '0' },
+                            '50%': { transform: 'scale(1.05)' },
+                            '70%': { transform: 'scale(0.9)' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-indigo-100 via-purple-50 to-pink-100 text-gray-900 font-sans min-h-screen">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-green-700 via-emerald-600 to-teal-500 text-white py-8 shadow-2xl">
+        <div class="container mx-auto px-4 text-center animate-fade-in">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">El Futuro del Anime</h1>
+            <p class="text-lg md:text-xl">Tendencias emergentes y visiones del mañana</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-xl py-4">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-purple-600 hover:text-purple-800 font-semibold">← Volver al Inicio</a>
+                <ul class="flex space-x-6">
+                    <li><a href="origenes.html" class="text-purple-600 hover:text-purple-800">Orígenes</a></li>
+                    <li><a href="edad-oro.html" class="text-purple-600 hover:text-purple-800">Edad de Oro</a></li>
+                    <li><a href="moderno.html" class="text-purple-600 hover:text-purple-800">Anime Moderno</a></li>
+                    <li><a href="futuro.html" class="text-green-700 font-semibold">Futuro</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12 space-y-16">
+        <!-- Intro -->
+        <section class="bg-white rounded-2xl shadow-2xl p-10 animate-slide-up">
+            <h2 class="text-3xl font-bold text-green-600 mb-6">Hacia el Horizonte (2025 y Más Allá)</h2>
+            <p class="text-gray-700 leading-relaxed mb-6">
+                El futuro del anime está lleno de posibilidades emocionantes. Con avances en IA, realidad virtual, blockchain y colaboraciones globales, el anime está evolucionando más allá de la pantalla tradicional. ¿Cómo se verá el anime en una década? Exploremos las tendencias que están dando forma al mañana.
+            </p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Anime_eye.svg/800px-Anime_eye.svg.png" alt="Futuro del Anime" class="w-full rounded-lg shadow-lg animate-bounce-in">
+        </section>
+
+        <!-- Future Timeline -->
+        <section class="bg-white rounded-2xl shadow-2xl p-10 animate-slide-up">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">Línea del Tiempo Futurista</h2>
+            <div class="relative">
+                <div class="absolute left-1/2 transform -translate-x-1/2 w-1 bg-gradient-to-b from-green-500 to-emerald-500 h-full"></div>
+                <div class="space-y-12">
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-xl font-semibold text-green-600">2025</h3>
+                            <p class="text-gray-600">IA generativa crea animaciones personalizadas y colabora en guiones.</p>
+                        </div>
+                        <div class="w-4 h-4 bg-green-500 rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="w-1/2 pl-8">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Anime_eye.svg" alt="IA en Anime" class="rounded-md shadow-md">
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Anime_eye.svg" alt="VR Anime" class="rounded-md shadow-md">
+                        </div>
+                        <div class="w-4 h-4 bg-emerald-500 rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-xl font-semibold text-emerald-600">2030</h3>
+                            <p class="text-gray-600">Experiencias de realidad virtual inmersivas donde los espectadores entran en los mundos del anime.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-xl font-semibold text-teal-600">2035</h3>
+                            <p class="text-gray-600">Blockchain permite propiedad digital de personajes y mundos, con NFTs interactivos.</p>
+                        </div>
+                        <div class="w-4 h-4 bg-teal-500 rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="w-1/2 pl-8">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Anime_eye.svg" alt="Blockchain Anime" class="rounded-md shadow-md">
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Anime_eye.svg" alt="Colaboraciones Globales" class="rounded-md shadow-md">
+                        </div>
+                        <div class="w-4 h-4 bg-teal-600 rounded-full border-4 border-white shadow-lg"></div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-xl font-semibold text-teal-700">2040</h3>
+                            <p class="text-gray-600">Colaboraciones globales crean animes multiculturales con equipos de todo el mundo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emerging Technologies -->
+        <section class="bg-white rounded-2xl shadow-2xl p-10 animate-slide-up">
+            <h2 class="text-3xl font-bold text-green-600 mb-8">Tecnologías Emergentes</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-green-100 to-emerald-100 p-6 rounded-xl">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Anime_eye.svg" alt="Inteligencia Artificial" class="w-full h-32 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-green-800 mb-2">Inteligencia Artificial</h3>
+                    <p class="text-gray-700">Desde generación automática de animaciones hasta asistentes creativos que ayudan a los directores.</p>
+                </div>
+                <div class="bg-gradient-to-br from-emerald-100 to-teal-100 p-6 rounded-xl">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Anime_eye.svg" alt="Realidad Virtual" class="w-full h-32 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-emerald-800 mb-2">Realidad Virtual/Aumentada</h3>
+                    <p class="text-gray-700">Sumérgete completamente en los mundos del anime con experiencias 360° interactivas.</p>
+                </div>
+                <div class="bg-gradient-to-br from-teal-100 to-cyan-100 p-6 rounded-xl">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Anime_eye.svg" alt="Blockchain NFTs" class="w-full h-32 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-teal-800 mb-2">Blockchain y NFTs</h3>
+                    <p class="text-gray-700">Propiedad digital de arte, personajes y experiencias únicas en el metaverso.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Speculative Visions -->
+        <section class="bg-gradient-to-r from-green-600 to-emerald-600 text-white rounded-2xl p-10 animate-slide-up">
+            <h2 class="text-3xl font-bold text-center mb-6">Visiones Especulativas</h2>
+            <div class="space-y-6">
+                <div class="bg-white bg-opacity-10 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3">Anime Personalizado</h3>
+                    <p>Historias generadas por IA basadas en tus preferencias, con personajes que evolucionan según tus elecciones.</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3">Realidad Híbrida</h3>
+                    <p>Mundos virtuales donde el anime se mezcla con la vida real, permitiendo interacciones sociales inmersivas.</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3">Narrativas Transmedia</h3>
+                    <p>Historias que se extienden a través de múltiples realidades: anime, VR, juegos y vida cotidiana.</p>
+                </div>
+            </div>
+            <blockquote class="text-xl italic border-l-4 border-white pl-4 mt-6">
+                "El futuro del anime no es solo ver historias; es vivirlas."
+            </blockquote>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="text-center animate-slide-up">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">¿Qué Piensas del Futuro?</h2>
+            <p class="text-lg text-gray-700 mb-8">El anime ha evolucionado increíblemente. ¿Qué innovaciones te emocionan más? ¿Cómo imaginas el anime en 2050?</p>
+            <button class="bg-gradient-to-r from-green-500 to-emerald-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-110 animate-pulse">
+                Comparte tus Ideas
+            </button>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-800 to-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Historia del Anime. El viaje continúa... ¿adónde nos llevará?</p>
+        </div>
+    </footer>
+</body>
+</html>
